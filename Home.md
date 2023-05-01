@@ -2,7 +2,8 @@
 
 ### Resources
 
-- [Visual Studio Code Plugin](https://marketplace.visualstudio.com/items?itemName=samt.samt)
+- [[Debugging the Language Server]]
+- [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=samt.samt)
 
 ### Help
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/samt)
