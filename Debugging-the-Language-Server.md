@@ -17,4 +17,5 @@ A SAMT language server started by the VS Code extension can be debugged by follo
    Now your debug console should look like this:
    ![grafik](https://user-images.githubusercontent.com/18013884/235462352-aa9debae-afb5-41de-8286-2b88e18b31cf.png)
    Now, if you set a breakpoint in an endpoint method and trigger that action in VS Code the debugger should open
-8. If you changed the language server repeat step 2 and use the "SAMT: Restart SAMT Server" command in VS Code
+8. If you changed the language server repeat step 2 and use the "SAMT: Restart SAMT Server" command via the command palette in VS Code
+   ![grafik](https://user-images.githubusercontent.com/18013884/235463300-ef26a89e-eaa5-4b6a-ac40-79f1c65c814b.png)
